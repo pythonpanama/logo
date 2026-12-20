@@ -30,6 +30,7 @@ Los archivos actuales se encuentran en el directorio [`logos/`](../logos/):
 
 - **`python_v23.1.jpg`**: Versión primaria/estándar del logo de la comunidad.
 - **`python_v23.jpg`**: Versión alterna del logo.
+- **`python_panama_horizontal_gray.png`**: Versión horizontal con el nombre «Python Panamá» en la tipografía Flux (la que usa python.org), gris `#52525B`, fondo transparente. Usar sobre fondos claros (blanco o `#F8F9FA`); no sobre fondos oscuros, porque el texto pierde contraste.
 
 > **Nota:** Se recomienda el uso de formatos vectoriales (`.svg`) siempre que sea posible para impresión y diseño responsive, o PNG con fondo transparente para interfaces digitales.
 

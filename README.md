@@ -19,6 +19,7 @@
 | :---: | :--- | :---: | :--- | :---: |
 | <img src="logos/python_v23.1.jpg" width="100"/> | `python_v23.1.jpg` | JPG | Logo oficial de la comunidad (versión 23.1) | [Descargar](logos/python_v23.1.jpg) |
 | <img src="logos/python_v23.jpg" width="100"/> | `python_v23.jpg` | JPG | Logo alterno de la comunidad (versión 23.0) | [Descargar](logos/python_v23.jpg) |
+| <img src="logos/python_panama_horizontal_gray.png" width="140"/> | `python_panama_horizontal_gray.png` | PNG | Logo horizontal: ícono + «Python Panamá» en Flux, gris `#52525B`, fondo transparente (2857 × 600 px). Para fondos claros, correos y encabezados | [Descargar](logos/python_panama_horizontal_gray.png) |
 
 ---
 
