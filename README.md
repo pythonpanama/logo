@@ -5,8 +5,8 @@
   <p>Repositorio oficial de recursos visuales, logos y directrices de marca de la comunidad <strong>Python Panamá</strong>.</p>
 
   <p>
-    <a href="docs/brand-guidelines.md"><img src="https://img.shields.io/badge/Brand%20Guidelines-Documentación-306998?style=flat-square" alt="Brand Guidelines"/></a>
-    <a href="LICENSE"><img src="https://img.shields.io/badge/Licencia-MIT-FFD43B?style=flat-square&labelColor=306998" alt="Licencia"/></a>
+    <a href="docs/brand-guidelines.md"><img src="https://img.shields.io/badge/Brand%20Guidelines-Documentación-0039ED?style=flat-square" alt="Brand Guidelines"/></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/Licencia-MIT-FFCF00?style=flat-square&labelColor=0039ED" alt="Licencia"/></a>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/Contribuciones-Bienvenidas-brightgreen?style=flat-square" alt="Contribuciones"/></a>
   </p>
 </div>
@@ -27,11 +27,12 @@
 
 | Color | HEX | Muestra |
 | :--- | :---: | :---: |
-| **Python Blue** | `#306998` | 🟦 |
-| **Python Yellow** | `#FFD43B` | 🟨 |
-| **Dark Slate** | `#1E415E` | ⬛ |
+| **Azul** | `#0039ED` | ![#0039ED](https://img.shields.io/badge/%20-%20-0039ED?style=flat-square) |
+| **Azul medio** | `#0069F8` | ![#0069F8](https://img.shields.io/badge/%20-%20-0069F8?style=flat-square) |
+| **Gris de texto** | `#56607A` | ![#56607A](https://img.shields.io/badge/%20-%20-56607A?style=flat-square) |
+| **Amarillo** | `#FFCF00` | ![#FFCF00](https://img.shields.io/badge/%20-%20-FFCF00?style=flat-square) |
 
-Para directrices de tipografía, márgenes de respeto y ejemplos de aplicación, consulta la [**Guía de Uso de Marca**](docs/brand-guidelines.md).
+La paleta completa, los márgenes de respeto y las reglas de uso están en la [**Guía de Uso de Marca**](docs/brand-guidelines.md).
 
 ---
 
