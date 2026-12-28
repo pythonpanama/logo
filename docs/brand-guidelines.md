@@ -40,6 +40,10 @@ Los archivos actuales se encuentran en el directorio [`logos/`](../logos/):
 - **`python_v23.1.jpg`**: Versión primaria/estándar del logo de la comunidad.
 - **`python_v23.jpg`**: Versión alterna del logo.
 - **`python_panama_horizontal_gray.png`**: Versión horizontal con el nombre «Python Panamá» en la tipografía Flux (la que usa python.org), gris `#52525B`, fondo transparente. Usar sobre fondos claros (blanco o `#F5F8FF`); no sobre fondos oscuros, porque el texto pierde contraste.
+  - **Alineación:** la altura de las mayúsculas coincide con el cuerpo del ícono: la «P» empieza en su borde superior y se apoya en su borde inferior.
+  - **Espaciado:** el módulo **X** es la altura de la cabeza de la serpiente. Hay 1 X entre el ícono y el nombre, y 1 X entre las dos palabras.
+  - **Área libre:** el archivo está recortado al ras para alinearlo con facilidad; deja 1 X (23 % de la altura del logo) libre por cada lado al colocarlo.
+  - **Tamaño mínimo recomendado en pantalla:** 24 px de alto. Por debajo, el nombre se lee con dificultad.
 
 > **Nota:** Se recomienda el uso de formatos vectoriales (`.svg`) siempre que sea posible para impresión y diseño responsive, o PNG con fondo transparente para interfaces digitales.
 
